@@ -22,11 +22,11 @@ The most significant weekly drops across all three banks clustered around the sa
 
 Hardest problem I solved
 
-Authenticating Python with Google BigQuery using a service account credentials file. The pipeline initially returned a 403 Forbidden error despite the service account existing — the issue was insufficient IAM permissions. I diagnosed it by reading the error response carefully, identified that bigquery.jobs.create permission was missing, and resolved it by assigning the correct roles in Google Cloud IAM. I also used AI-generated code to scaffold the BigQuery loading function, then had to modify it after identifying that the date column needed explicit TIMESTAMP typing to load correctly.
+Authenticating Python with Google BigQuery using a service account credentials file. The pipeline initially returned a 403 Forbidden error despite the service account existing. The issue was insufficient IAM permissions. I diagnosed it by reading the error response carefully, identified that bigquery.jobs.create permission was missing, and resolved it by assigning the correct roles in Google Cloud IAM. I also used AI-generated code to scaffold the BigQuery loading function, then had to modify it after identifying that the date column needed explicit TIMESTAMP typing to load correctly.
 
 What I would build next
 
-With more time I would add further drill-down capability to extract deeper insights from the data — breaking performance down by quarter, adding more UK banking sector tickers for a broader comparison, and building a forecasting layer using historical returns to model potential future price movements. I would also automate the pipeline to refresh weekly so the dashboard always reflects current market data.
+With more time I would add further drill-down capability to extract deeper insights from the data, breaking performance down by quarter, adding more UK banking sector tickers for a broader comparison, and building a forecasting layer using historical returns to model potential future price movements. I would also automate the pipeline to refresh weekly so the dashboard always reflects current market data.
 
 Tech stack
 
